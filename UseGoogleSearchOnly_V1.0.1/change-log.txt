@@ -1,0 +1,5 @@
+1.0 
+Compiled list of search engines.
+
+1.0.1
+Added a few more urls and changed the extension name.
